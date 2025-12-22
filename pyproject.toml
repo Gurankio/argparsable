@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "argparsable"
+version = "1.0.0"
+description = "Better API for std's argparse"
+readme = "README.md"
+licence = { file = "LICENSE" }
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["argparsable.py"]
